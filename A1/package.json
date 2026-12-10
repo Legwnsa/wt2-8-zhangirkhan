@@ -1,0 +1,22 @@
+{
+  "name": "wt2-8-zhangirkhan",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Legwnsa/wt2-8-zhangirkhan#readme",
+  "bugs": {
+    "url": "https://github.com/Legwnsa/wt2-8-zhangirkhan/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Legwnsa/wt2-8-zhangirkhan.git"
+  },
+  "license": "ISC",
+  "author": "Temirlan",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  }
+}
