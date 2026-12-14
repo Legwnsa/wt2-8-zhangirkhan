@@ -102,9 +102,3 @@ data/history.json    history (created by the server if it does not exist)
 - Validation is in a separate module and returns all errors at once. The form and the server use the same limits.
 - All routes are stored in a `Map` ("METHOD /path" -> handler), so 404 and 405 are handled in one place.
 - History writes go through a promise queue, so two requests at the same time do not lose data.
-
-# AI usage
-
-- Tool: gemini.
-- Used for: code debugging and explaining of complicated parts. Readme stylization
-- What I did myself: understood the project, how it works and assembled all required parts together as described in requirements.
