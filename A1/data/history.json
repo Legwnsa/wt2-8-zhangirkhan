@@ -1,0 +1,134 @@
+[
+  {
+    "id": "e9a0a706-5141-4e32-855d-d418c796730d",
+    "input": {
+      "wakeTime": "08:00",
+      "fallAsleepMinutes": 15
+    },
+    "result": {
+      "bedtimes": [
+        {
+          "cycles": 6,
+          "bedtime": "22:45",
+          "sleepHours": 9,
+          "category": "full",
+          "label": "Full rest(6)"
+        },
+        {
+          "cycles": 5,
+          "bedtime": "00:15",
+          "sleepHours": 7.5,
+          "category": "good",
+          "label": "Good(5)"
+        },
+        {
+          "cycles": 4,
+          "bedtime": "01:45",
+          "sleepHours": 6,
+          "category": "minimum",
+          "label": "Minimum(<5)"
+        }
+      ]
+    },
+    "createdAt": "2026-12-14T15:36:25.140Z"
+  },
+  {
+    "id": "6e542338-a7a2-4ebc-8391-32d97947aed7",
+    "input": {
+      "wakeTime": "07:00",
+      "fallAsleepMinutes": 15
+    },
+    "result": {
+      "bedtimes": [
+        {
+          "cycles": 6,
+          "bedtime": "21:45",
+          "sleepHours": 9,
+          "category": "full",
+          "label": "Full rest(6)"
+        },
+        {
+          "cycles": 5,
+          "bedtime": "23:15",
+          "sleepHours": 7.5,
+          "category": "good",
+          "label": "Good(5)"
+        },
+        {
+          "cycles": 4,
+          "bedtime": "00:45",
+          "sleepHours": 6,
+          "category": "minimum",
+          "label": "Minimum(<5)"
+        }
+      ]
+    },
+    "createdAt": "2026-12-14T15:49:47.079Z"
+  },
+  {
+    "id": "105da363-606d-4437-9534-40871e954893",
+    "input": {
+      "wakeTime": "08:08",
+      "fallAsleepMinutes": 120
+    },
+    "result": {
+      "bedtimes": [
+        {
+          "cycles": 6,
+          "bedtime": "21:08",
+          "sleepHours": 9,
+          "category": "full",
+          "label": "Full rest(6)"
+        },
+        {
+          "cycles": 5,
+          "bedtime": "22:38",
+          "sleepHours": 7.5,
+          "category": "good",
+          "label": "Good(5)"
+        },
+        {
+          "cycles": 4,
+          "bedtime": "00:08",
+          "sleepHours": 6,
+          "category": "minimum",
+          "label": "Minimum(<5)"
+        }
+      ]
+    },
+    "createdAt": "2026-12-18T08:16:09.904Z"
+  },
+  {
+    "id": "e6efb995-a3e6-4d30-8837-e28f834cf7dc",
+    "input": {
+      "wakeTime": "06:00",
+      "fallAsleepMinutes": 15
+    },
+    "result": {
+      "bedtimes": [
+        {
+          "cycles": 6,
+          "bedtime": "20:45",
+          "sleepHours": 9,
+          "category": "full",
+          "label": "Full rest(6)"
+        },
+        {
+          "cycles": 5,
+          "bedtime": "22:15",
+          "sleepHours": 7.5,
+          "category": "good",
+          "label": "Good(5)"
+        },
+        {
+          "cycles": 4,
+          "bedtime": "23:45",
+          "sleepHours": 6,
+          "category": "minimum",
+          "label": "Minimum(<5)"
+        }
+      ]
+    },
+    "createdAt": "2026-12-18T08:16:39.880Z"
+  }
+]
