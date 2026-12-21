@@ -1,0 +1,57 @@
+<%- include('../partials/header') %>
+<% const isEdit = Boolean(habit.id); %>
+<h1><%= isEdit ? 'Edit habit' : 'New habit' %></h1>
+
+<% if (formError) { %><div class="error-box"><%= formError %></div><% } %>
+<% if (Object.keys(errors).length > 0) { %><div class="error-box">Please fix the errors below</div><% } %>
+
+<form method="POST" action="<%= isEdit ? '/habits/' + habit.id : '/habits' %>">
+  <div class="field">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" value="<%= habit.name || '' %>" minlength="2" maxlength="80" required>
+    <% if (errors.name) { %><p class="error"><%= errors.name %></p><% } %>
+  </div>
+
+  <div class="field">
+    <label for="category">Category</label>
+    <select id="category" name="category" required>
+      <option value="">Choose...</option>
+      <% categories.forEach(function (c) { %>
+        <option value="<%= c %>" <%= habit.category === c ? 'selected' : '' %>><%= c %></option>
+      <% }) %>
+    </select>
+    <% if (errors.category) { %><p class="error"><%= errors.category %></p><% } %>
+  </div>
+
+  <div class="field">
+    <label for="frequency">Frequency</label>
+    <select id="frequency" name="frequency" required>
+      <% frequencies.forEach(function (f) { %>
+        <option value="<%= f %>" <%= habit.frequency === f ? 'selected' : '' %>><%= f %></option>
+      <% }) %>
+    </select>
+    <% if (errors.frequency) { %><p class="error"><%= errors.frequency %></p><% } %>
+  </div>
+
+  <div class="field">
+    <label for="targetPerWeek">Target per week (1-7)</label>
+    <input type="number" id="targetPerWeek" name="targetPerWeek" value="<%= habit.targetPerWeek ?? '' %>"
+           min="1" max="7" step="1" required>
+    <% if (errors.targetPerWeek) { %><p class="error"><%= errors.targetPerWeek %></p><% } %>
+  </div>
+
+  <div class="field">
+    <label for="startDate">Start date</label>
+    <input type="date" id="startDate" name="startDate" value="<%= habit.startDate || '' %>" required>
+    <% if (errors.startDate) { %><p class="error"><%= errors.startDate %></p><% } %>
+  </div>
+
+  <div class="field checkbox">
+    <input type="checkbox" id="archived" name="archived" <%= (habit.archived === true || habit.archived === 'on') ? 'checked' : '' %>>
+    <label for="archived">Archived</label>
+  </div>
+
+  <button type="submit"><%= isEdit ? 'Save changes' : 'Create habit' %></button>
+  <a href="<%= isEdit ? '/habits/' + habit.id : '/habits' %>">Cancel</a>
+</form>
+<%- include('../partials/footer') %>

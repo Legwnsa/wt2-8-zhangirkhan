@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ecbb2f73-dce7-444b-b842-bd1026bd0063",
+    "name": "Morning run",
+    "frequency": "daily",
+    "targetPerWeek": 7,
+    "category": "sport",
+    "startDate": "2026-09-01",
+    "archived": false,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "48bbf50f-de75-469b-a7c1-421a5c8db7c0",
+    "name": "Drink 2 liters of water",
+    "frequency": "daily",
+    "targetPerWeek": 7,
+    "category": "health",
+    "startDate": "2026-09-03",
+    "archived": false,
+    "createdAt": "2026-12-01T09:01:00.000Z",
+    "updatedAt": "2026-12-01T09:01:00.000Z"
+  },
+  {
+    "id": "f0525117-d41b-44d6-adcb-ed1f1b56858e",
+    "name": "Read 20 pages",
+    "frequency": "daily",
+    "targetPerWeek": 7,
+    "category": "study",
+    "startDate": "2026-09-10",
+    "archived": false,
+    "createdAt": "2026-12-01T09:02:00.000Z",
+    "updatedAt": "2026-12-01T09:02:00.000Z"
+  },
+  {
+    "id": "e429b2f2-f019-444f-9dde-6c07e0e56b6b",
+    "name": "Temirlan Zhangirkhan, 253165: practice Node.js",
+    "frequency": "daily",
+    "targetPerWeek": 7,
+    "category": "study",
+    "startDate": "2026-12-07",
+    "archived": false,
+    "createdAt": "2026-12-01T09:03:00.000Z",
+    "updatedAt": "2026-12-01T09:03:00.000Z"
+  },
+  {
+    "id": "01eaf067-d16b-4cb5-af42-f5818a75d5ae",
+    "name": "Gym workout",
+    "frequency": "weekly",
+    "targetPerWeek": 3,
+    "category": "sport",
+    "startDate": "2026-09-15",
+    "archived": false,
+    "createdAt": "2026-12-01T09:04:00.000Z",
+    "updatedAt": "2026-12-01T09:04:00.000Z"
+  },
+  {
+    "id": "ffe74885-9def-4d49-b903-c5e40de7cfb2",
+    "name": "Meditation 10 minutes",
+    "frequency": "daily",
+    "targetPerWeek": 7,
+    "category": "mindfulness",
+    "startDate": "2026-10-01",
+    "archived": false,
+    "createdAt": "2026-12-01T09:05:00.000Z",
+    "updatedAt": "2026-12-01T09:05:00.000Z"
+  },
+  {
+    "id": "a478f62a-fd1a-44dc-bb64-67202c29f703",
+    "name": "Weekly budget review",
+    "frequency": "weekly",
+    "targetPerWeek": 1,
+    "category": "work",
+    "startDate": "2026-10-05",
+    "archived": false,
+    "createdAt": "2026-12-01T09:06:00.000Z",
+    "updatedAt": "2026-12-01T09:06:00.000Z"
+  },
+  {
+    "id": "d9a7c7e4-ce70-4d9a-9e46-aa3d63a7b013",
+    "name": "Solve 3 LeetCode problems",
+    "frequency": "weekly",
+    "targetPerWeek": 5,
+    "category": "study",
+    "startDate": "2026-11-02",
+    "archived": false,
+    "createdAt": "2026-12-01T09:08:00.000Z",
+    "updatedAt": "2026-12-01T09:08:00.000Z"
+  },
+  {
+    "id": "ed82d372-fd0e-4946-83f3-53c0b32eec93",
+    "name": "No sugar in tea",
+    "frequency": "daily",
+    "targetPerWeek": 7,
+    "category": "health",
+    "startDate": "2026-08-20",
+    "archived": true,
+    "createdAt": "2026-12-01T09:09:00.000Z",
+    "updatedAt": "2026-12-01T09:09:00.000Z"
+  }
+]
