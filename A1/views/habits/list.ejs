@@ -1,0 +1,83 @@
+<%- include('../partials/header') %>
+<h1>Habits</h1>
+
+<% if (message) { %><div class="message"><%= message %></div><% } %>
+
+<form method="GET" action="/habits" class="filters">
+  <div class="field">
+    <label for="q">Search by name</label>
+    <input type="text" id="q" name="q" value="<%= options.q %>" maxlength="100">
+  </div>
+
+  <div class="field">
+    <label for="category">Category</label>
+    <select id="category" name="category">
+      <option value="">All</option>
+      <% categories.forEach(function (c) { %>
+        <option value="<%= c %>" <%= options.category === c ? 'selected' : '' %>><%= c %></option>
+      <% }) %>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="sort">Sort by</label>
+    <select id="sort" name="sort">
+      <% sortFields.forEach(function (f) { %>
+        <option value="<%= f %>" <%= options.sort === f ? 'selected' : '' %>><%= f %></option>
+      <% }) %>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="order">Order</label>
+    <select id="order" name="order">
+      <option value="asc" <%= options.order === 'asc' ? 'selected' : '' %>>asc</option>
+      <option value="desc" <%= options.order === 'desc' ? 'selected' : '' %>>desc</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="limit">Per page</label>
+    <select id="limit" name="limit">
+      <% [5, 10, 20].forEach(function (n) { %>
+        <option value="<%= n %>" <%= options.limit === n ? 'selected' : '' %>><%= n %></option>
+      <% }) %>
+    </select>
+  </div>
+
+  <button type="submit">Apply</button>
+  <a href="/habits" class="button-link">Reset</a>
+</form>
+
+<p><a href="/habits/new" class="button-link primary">+ New habit</a></p>
+
+<% if (habits.length === 0) { %>
+  <p>No habits found.</p>
+<% } else { %>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Name</th><th>Category</th><th>Frequency</th><th>Target / week</th><th>Start date</th><th>Archived</th></tr>
+      </thead>
+      <tbody>
+        <% habits.forEach(function (h) { %>
+          <tr>
+            <td><a href="/habits/<%= h.id %>"><%= h.name %></a></td>
+            <td><%= h.category %></td>
+            <td><%= h.frequency %></td>
+            <td><%= h.targetPerWeek %></td>
+            <td><%= h.startDate %></td>
+            <td><%= h.archived ? 'yes' : 'no' %></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+<% } %>
+
+<div class="pagination">
+  <% if (prevUrl) { %><a href="<%= prevUrl %>">&laquo; Previous</a><% } %>
+  <span>Page <%= page %> of <%= totalPages %> (<%= total %> habits)</span>
+  <% if (nextUrl) { %><a href="<%= nextUrl %>">Next &raquo;</a><% } %>
+</div>
+<%- include('../partials/footer') %>

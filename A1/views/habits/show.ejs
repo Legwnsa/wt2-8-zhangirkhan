@@ -1,0 +1,23 @@
+<%- include('../partials/header') %>
+<h1><%= habit.name %></h1>
+
+<% if (message) { %><div class="message"><%= message %></div><% } %>
+
+<dl class="details">
+  <dt>Category</dt><dd><%= habit.category %></dd>
+  <dt>Frequency</dt><dd><%= habit.frequency %></dd>
+  <dt>Target per week</dt><dd><%= habit.targetPerWeek %></dd>
+  <dt>Start date</dt><dd><%= habit.startDate %></dd>
+  <dt>Archived</dt><dd><%= habit.archived ? 'yes' : 'no' %></dd>
+  <dt>Created</dt><dd><%= habit.createdAt %></dd>
+  <dt>Updated</dt><dd><%= habit.updatedAt %></dd>
+</dl>
+
+<div class="actions">
+  <a href="/habits/<%= habit.id %>/edit" class="button-link">Edit</a>
+  <form method="POST" action="/habits/<%= habit.id %>/delete" data-confirm="Delete this habit?">
+    <button type="submit" class="danger">Delete</button>
+  </form>
+  <a href="/habits">Back to the list</a>
+</div>
+<%- include('../partials/footer') %>
