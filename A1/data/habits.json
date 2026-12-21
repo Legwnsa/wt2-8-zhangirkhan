@@ -77,17 +77,6 @@
     "updatedAt": "2026-12-01T09:06:00.000Z"
   },
   {
-    "id": "21c4c3ad-6071-4294-9b51-dc7fb43fd08e",
-    "name": "Call parents",
-    "frequency": "weekly",
-    "targetPerWeek": 2,
-    "category": "other",
-    "startDate": "2026-10-12",
-    "archived": false,
-    "createdAt": "2026-12-01T09:07:00.000Z",
-    "updatedAt": "2026-12-01T09:07:00.000Z"
-  },
-  {
     "id": "d9a7c7e4-ce70-4d9a-9e46-aa3d63a7b013",
     "name": "Solve 3 LeetCode problems",
     "frequency": "weekly",
